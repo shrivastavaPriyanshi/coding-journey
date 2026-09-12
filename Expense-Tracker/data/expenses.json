@@ -5,5 +5,26 @@
         "amount": 250.0,
         "category": "Food",
         "description": "Dinner"
+    },
+    {
+        "id": 2,
+        "date": "2026-09-11",
+        "amount": 250.0,
+        "category": "Food Dinner",
+        "description": "party/birthday"
+    },
+    {
+        "id": 3,
+        "date": "2026-09-11",
+        "amount": 300.0,
+        "category": "Travel",
+        "description": "holiday/work"
+    },
+    {
+        "id": 4,
+        "date": "2026-09-11",
+        "amount": 500.0,
+        "category": "Shopping",
+        "description": "clothes/need"
     }
 ]
